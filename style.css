@@ -1,0 +1,63 @@
+.rope{
+    width: 4px;
+    height: 50px;
+    background-color: #000;
+    position: absolute;
+    left: 227px;
+    top: 50px;
+}
+.horizontal{
+    width: 130px;
+    height: 7px;
+    background-color: #000;
+    position: absolute;
+    left: 120px;
+    top: 50px;
+}
+.stand{
+    width: 7px;
+    height: 300px;
+    background-color: #000;
+    position: absolute;
+    left: 120px;
+    top: 50px;
+}
+.pillar{
+    width: 7px;
+    height: 50px;
+    background-color: #000;
+    position: absolute;
+    left: 140px;
+    top: 45px;
+    transform: rotate(45deg);
+}
+.ground{
+    width: 400px;
+    height: 5px;
+    background-color: #000;
+    position: absolute;
+    top: 350px;
+    left: 0px;
+}
+
+.keyboard{
+    position: absolute;
+    bottom: 200px;
+    left: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    width: 400px;
+background-color: rgb(169, 169, 169);
+border-radius: 7px;
+}
+
+button{
+    width: 30px;
+    height: 30px;
+    background-color: #dadada;
+    border: 2px solid #000;
+    border-radius: 5px;
+    margin: 5px;
+    font-size: 20px;
+    cursor: pointer;
+}

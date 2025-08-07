@@ -1,0 +1,165 @@
+const keyboard = document.getElementById("keyboard");
+keyboard.className = "keyboard";
+// Q
+const buttonQ = document.createElement("button");
+const Q = document.createTextNode("Q");
+buttonQ.appendChild(Q);
+keyboard.appendChild(buttonQ);
+// W
+const buttonW = document.createElement("button");
+const W = document.createTextNode("W");
+buttonW.appendChild(W);
+keyboard.appendChild(buttonW);
+// E
+const buttonE = document.createElement("button");
+const E = document.createTextNode("E");
+buttonE.appendChild(E);
+keyboard.appendChild(buttonE);
+// R
+const buttonR = document.createElement("button");
+const R = document.createTextNode("R");
+buttonR.appendChild(R);
+keyboard.appendChild(buttonR);
+// T
+const buttonT = document.createElement("button");
+const T = document.createTextNode("T");
+buttonT.appendChild(T);
+keyboard.appendChild(buttonT);
+// Y
+const buttonY = document.createElement("button");
+const Y = document.createTextNode("Y");
+buttonY.appendChild(Y);
+keyboard.appendChild(buttonY);
+// U
+const buttonU = document.createElement("button");
+const U = document.createTextNode("U");
+buttonU.appendChild(U);
+keyboard.appendChild(buttonU);
+// I
+const buttonI = document.createElement("button");
+const I = document.createTextNode("I");
+buttonI.appendChild(I);
+keyboard.appendChild(buttonI);
+// O
+const buttonO = document.createElement("button");
+const O = document.createTextNode("O");
+buttonO.appendChild(O);
+keyboard.appendChild(buttonO);
+// P
+const buttonP = document.createElement("button");
+const P = document.createTextNode("P");
+buttonP.appendChild(P);
+keyboard.appendChild(buttonP);
+// A
+const buttonA = document.createElement("button");
+const A = document.createTextNode("A");
+buttonA.appendChild(A);
+keyboard.appendChild(buttonA);
+// S
+const buttonS = document.createElement("button");
+const S = document.createTextNode("S");
+buttonS.appendChild(S);
+keyboard.appendChild(buttonS);
+// D
+const buttonD = document.createElement("button");
+const D = document.createTextNode("D");
+buttonD.appendChild(D);
+keyboard.appendChild(buttonD);
+// F
+const buttonF = document.createElement("button");
+const F = document.createTextNode("F");
+buttonF.appendChild(F);
+keyboard.appendChild(buttonF);
+// G
+const buttonG = document.createElement("button");
+const G = document.createTextNode("G");
+buttonG.appendChild(G);
+keyboard.appendChild(buttonG);
+// H
+const buttonH = document.createElement("button");
+const H = document.createTextNode("H");
+buttonH.appendChild(H);
+keyboard.appendChild(buttonH);
+// J
+const buttonJ = document.createElement("button");
+const J = document.createTextNode("J");
+buttonJ.appendChild(J);
+keyboard.appendChild(buttonJ);
+// K
+const buttonK = document.createElement("button");
+const K = document.createTextNode("K");
+buttonK.appendChild(K);
+keyboard.appendChild(buttonK);
+// L
+const buttonL = document.createElement("button");
+const L = document.createTextNode("L");
+buttonL.appendChild(L);
+keyboard.appendChild(buttonL);
+// Z
+const buttonZ = document.createElement("button");
+const Z = document.createTextNode("Z");
+buttonZ.appendChild(Z);
+keyboard.appendChild(buttonZ);
+// X
+const buttonX = document.createElement("button");
+const X = document.createTextNode("X");
+buttonX.appendChild(X);
+keyboard.appendChild(buttonX);
+// C
+const buttonC = document.createElement("button");
+const C = document.createTextNode("C");
+buttonC.appendChild(C);
+keyboard.appendChild(buttonC);
+// V
+const buttonV = document.createElement("button");
+const V = document.createTextNode("V");
+buttonV.appendChild(V);
+keyboard.appendChild(buttonV);
+// B
+const buttonB = document.createElement("button");
+const B = document.createTextNode("B");
+buttonB.appendChild(B);
+keyboard.appendChild(buttonB);
+// N
+const buttonN = document.createElement("button");
+const N = document.createTextNode("N");
+buttonN.appendChild(N);
+keyboard.appendChild(buttonN);
+// M
+const buttonM = document.createElement("button");
+const M = document.createTextNode("M");
+buttonM.appendChild(M);
+keyboard.appendChild(buttonM);
+
+
+
+
+
+
+      // ...existing code...
+      //   if (chosenword.split("").includes(letterNode.textContent)) {
+
+      //     console.log("correct letter");
+      //   }else{
+      //     console.log("incorrect letter");
+      //     incorrect=incorrect + 1;
+
+      //     if (incorrect >= 1) {
+      //         updateHangman();
+      //     }
+      //     if (incorrect >= 2) {
+      //         updateHangman();
+      //     }
+      //     if (incorrect >= 3) {
+      //         updateHangman();
+      //     }
+      //     if (incorrect >= 4) {
+      //         updateHangman();
+      //     }
+      //     if (incorrect >= 5) {
+      //         updateHangman();
+      //     }
+      //     if (incorrect >= 6) {
+      //         updateHangman();
+      //     }
+      //   }
